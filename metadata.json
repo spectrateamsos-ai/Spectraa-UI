@@ -1,0 +1,8 @@
+{
+  "name": "Spectra Changed UI/UX",
+  "description": "An accessibility app to help people use their phones comfortably without glasses, featuring a magnifier, text enhancer, voice reader, reading mode, eye exercises, AI chatbot, complex query AI, and fast AI responses.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
